@@ -1,0 +1,20 @@
+
+# Added by security audit
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.crt
+credentials.json
+credentials*.json
+serviceAccount*.json
+*service-account*.json
+secrets.json
+.aws/
+.ssh/
+.DS_Store
+
